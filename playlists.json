@@ -1,0 +1,18 @@
+{
+  "active" : true,
+  "playlists_active" : true,
+  "playlists": [
+    {
+      "id": "cobra",
+      "name": "Cobra",
+      "url": "http://cobmain.top:80",
+      "logo": ""
+    },
+    {
+      "id": "tornado",
+      "name": "Tornado",
+      "url": "http://tornado-pro.com:8080",
+      "logo": ""
+    }
+  ]
+}
